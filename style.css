@@ -1,5 +1,5 @@
 /* -------------------------------------------------------------------
-   STUDIO MAISON INTERIOR DESIGN - OPTIMIZED LUXURY STYLESHEET
+   STUDIO MAISON INTERIOR DESIGN - FULLY RESPONSIVE LUXURY STYLESHEET
    ------------------------------------------------------------------- */
 
 @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap');
@@ -52,6 +52,7 @@
   box-sizing: border-box;
   margin: 0;
   padding: 0;
+  -webkit-tap-highlight-color: transparent;
 }
 
 html {
@@ -71,7 +72,7 @@ body {
 
 /* Custom Scrollbar Optimization */
 ::-webkit-scrollbar {
-  width: 9px;
+  width: 8px;
 }
 ::-webkit-scrollbar-track {
   background: var(--bg-dark);
@@ -108,7 +109,7 @@ ul {
 
 button, input, select, textarea {
   font-family: inherit;
-  font-size: inherit;
+  font-size: 16px; /* Prevents auto-zoom on mobile iOS Safari */
   outline: none;
   border: none;
 }
@@ -116,7 +117,7 @@ button, input, select, textarea {
 /* Section Rendering Performance Optimization */
 .about-section, .services-section, .projects-section, .process-section, .contact-section {
   content-visibility: auto;
-  contain-intrinsic-size: 1000px;
+  contain-intrinsic-size: 800px;
 }
 
 /* Hardware Acceleration Helpers */
@@ -199,6 +200,7 @@ button, input, select, textarea {
   position: relative;
   overflow: hidden;
   z-index: 1;
+  min-height: 48px;
 }
 
 .btn-primary {
@@ -207,7 +209,7 @@ button, input, select, textarea {
   border: 1px solid var(--color-primary);
 }
 
-.btn-primary:hover {
+.btn-primary:hover, .btn-primary:active {
   background-color: var(--color-gold);
   border-color: var(--color-gold);
   color: var(--color-white);
@@ -219,7 +221,7 @@ button, input, select, textarea {
   border: 1px solid var(--color-primary);
 }
 
-.btn-secondary:hover {
+.btn-secondary:hover, .btn-secondary:active {
   background-color: var(--color-primary);
   color: var(--color-white);
 }
@@ -230,7 +232,7 @@ button, input, select, textarea {
   border: 1px solid var(--color-gold);
 }
 
-.btn-gold:hover {
+.btn-gold:hover, .btn-gold:active {
   background-color: var(--color-gold-hover);
   border-color: var(--color-gold-hover);
   box-shadow: 0 10px 25px rgba(197, 168, 128, 0.35);
@@ -242,7 +244,7 @@ button, input, select, textarea {
   border: 1px solid rgba(255, 255, 255, 0.4);
 }
 
-.btn-outline-light:hover {
+.btn-outline-light:hover, .btn-outline-light:active {
   background-color: var(--color-white);
   border-color: var(--color-white);
   color: var(--color-primary);
@@ -254,10 +256,16 @@ button, input, select, textarea {
   border: 1px solid #25D366;
 }
 
-.btn-whatsapp:hover {
+.btn-whatsapp:hover, .btn-whatsapp:active {
   background-color: #1EBE5A;
   border-color: #1EBE5A;
   box-shadow: 0 10px 25px rgba(37, 211, 102, 0.4);
+}
+
+.btn-sm {
+  padding: 0.75rem 1.4rem;
+  font-size: 0.78rem;
+  min-height: 40px;
 }
 
 /* Icon SVG styling */
@@ -292,7 +300,7 @@ button, input, select, textarea {
   transition: var(--transition-smooth);
 }
 
-.floating-whatsapp:hover {
+.floating-whatsapp:hover, .floating-whatsapp:active {
   transform: translateY(-5px) scale(1.03);
   box-shadow: 0 15px 35px rgba(37, 211, 102, 0.5);
   background-color: #1EBE5A;
@@ -314,7 +322,7 @@ button, input, select, textarea {
   left: 0;
   width: 100%;
   z-index: 1000;
-  background: rgba(250, 248, 245, 0.88);
+  background: rgba(250, 248, 245, 0.92);
   backdrop-filter: blur(20px);
   -webkit-backdrop-filter: blur(20px);
   border-bottom: 1px solid var(--border-light);
@@ -384,6 +392,16 @@ button, input, select, textarea {
   width: 100%;
 }
 
+.nav-mobile-actions {
+  display: none;
+  flex-direction: column;
+  gap: 1rem;
+  width: 100%;
+  margin-top: 1.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--border-dark);
+}
+
 .header-actions {
   display: flex;
   align-items: center;
@@ -423,6 +441,7 @@ button, input, select, textarea {
   height: 20px;
   cursor: pointer;
   z-index: 1002;
+  padding: 2px 0;
 }
 
 .nav-toggle-label span {
@@ -437,9 +456,9 @@ button, input, select, textarea {
   display: none;
   position: fixed;
   inset: 0;
-  background: rgba(18, 20, 23, 0.65);
-  backdrop-filter: blur(4px);
-  -webkit-backdrop-filter: blur(4px);
+  background: rgba(18, 20, 23, 0.7);
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
   z-index: 1000;
   opacity: 0;
   transition: opacity 0.4s ease;
@@ -492,16 +511,16 @@ button, input, select, textarea {
 
 .hero-title {
   font-family: var(--font-serif);
-  font-size: clamp(3rem, 6.5vw, 5.5rem);
+  font-size: clamp(2.4rem, 6vw, 5.5rem);
   font-weight: 300;
-  line-height: 1.08;
+  line-height: 1.1;
   margin-bottom: 1.75rem;
   letter-spacing: -0.02em;
 }
 
 .hero-subtitle {
   font-family: var(--font-serif);
-  font-size: clamp(1.2rem, 2vw, 1.6rem);
+  font-size: clamp(1.1rem, 2vw, 1.6rem);
   font-style: italic;
   font-weight: 300;
   color: rgba(255, 255, 255, 0.88);
@@ -673,7 +692,7 @@ button, input, select, textarea {
 
 .services-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
   gap: 2rem;
 }
 
@@ -755,7 +774,7 @@ button, input, select, textarea {
 
 .projects-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(360px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
   gap: 2rem;
 }
 
@@ -782,7 +801,7 @@ button, input, select, textarea {
 .project-overlay {
   position: absolute;
   inset: 0;
-  background: linear-gradient(to top, rgba(18, 20, 23, 0.9) 0%, rgba(18, 20, 23, 0.1) 60%);
+  background: linear-gradient(to top, rgba(18, 20, 23, 0.92) 0%, rgba(18, 20, 23, 0.15) 60%);
   padding: 2.5rem;
   display: flex;
   flex-direction: column;
@@ -1079,7 +1098,7 @@ button, input, select, textarea {
   padding: 1rem 1.25rem;
   background-color: var(--bg-primary);
   border: 1px solid var(--border-light);
-  font-size: 0.95rem;
+  font-size: 1rem;
   color: var(--color-primary);
   transition: var(--transition-fast);
 }
@@ -1173,21 +1192,22 @@ button, input, select, textarea {
 }
 
 /* -------------------------------------------------------------------
-   RESPONSIVE DESIGN (TABLET & MOBILE)
+   RESPONSIVE DESIGN (TABLET & MOBILE BREAKPOINTS)
    ------------------------------------------------------------------- */
 
+/* Tablet Breakpoint (<= 1024px) */
 @media (max-width: 1024px) {
   .about-grid, .contact-grid {
     grid-template-columns: 1fr;
-    gap: 3rem;
+    gap: 3.5rem;
   }
 
   .about-image {
-    height: 450px;
+    height: 460px;
   }
 
   .about-image-badge {
-    bottom: -1rem;
+    bottom: -1.5rem;
     right: 1rem;
   }
 
@@ -1198,34 +1218,47 @@ button, input, select, textarea {
   .footer-top-grid {
     grid-template-columns: 1fr 1fr;
   }
+
+  .projects-header-flex {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+  }
 }
 
+/* Mobile Breakpoint (<= 768px) */
 @media (max-width: 768px) {
   :root {
     --section-padding: 70px 5%;
   }
 
+  /* Disable fixed background attachment on mobile for smooth performance */
+  .hero-section {
+    background-attachment: scroll;
+    padding: 120px 5% 70px;
+  }
+
   .floating-whatsapp {
-    bottom: 1.5rem;
-    right: 1.5rem;
-    padding: 0.75rem 1.2rem;
+    bottom: 1.25rem;
+    right: 1.25rem;
+    padding: 0.75rem 1.15rem;
     font-size: 0.8rem;
   }
 
-  /* Responsive Mobile Menu Toggle & Backdrop */
+  /* Mobile Drawer Menu */
   .nav-menu {
     position: fixed;
     top: 0;
     right: -100%;
-    width: 80%;
+    width: 85%;
     max-width: 320px;
     height: 100vh;
     background-color: var(--bg-dark);
     flex-direction: column;
     align-items: flex-start;
     justify-content: center;
-    padding: 3rem 2.5rem;
-    gap: 2rem;
+    padding: 3rem 2rem;
+    gap: 1.75rem;
     transition: right 0.4s cubic-bezier(0.16, 1, 0.3, 1);
     box-shadow: var(--shadow-dark);
     z-index: 1001;
@@ -1236,6 +1269,10 @@ button, input, select, textarea {
     font-size: 1.1rem;
   }
 
+  .nav-mobile-actions {
+    display: flex;
+  }
+
   .header-actions {
     display: none;
   }
@@ -1244,7 +1281,7 @@ button, input, select, textarea {
     display: flex;
   }
 
-  /* Checkbox hack activation */
+  /* Hamburger Toggle Activation */
   .nav-toggle-input:checked ~ .nav-menu {
     right: 0;
   }
@@ -1255,7 +1292,7 @@ button, input, select, textarea {
   }
 
   .nav-toggle-input:checked ~ .nav-toggle-label span:nth-child(1) {
-    transform: translateY(9px) rotate(45deg);
+    transform: translateY(7px) rotate(45deg);
     background-color: var(--color-white);
   }
 
@@ -1264,7 +1301,7 @@ button, input, select, textarea {
   }
 
   .nav-toggle-input:checked ~ .nav-toggle-label span:nth-child(3) {
-    transform: translateY(-9px) rotate(-45deg);
+    transform: translateY(-7px) rotate(-45deg);
     background-color: var(--color-white);
   }
 
@@ -1281,21 +1318,72 @@ button, input, select, textarea {
     grid-template-columns: 1fr;
   }
 
+  /* Make project overlay categories visible on mobile without hover */
+  .project-card {
+    height: 360px;
+  }
+
+  .project-category {
+    transform: translateY(0);
+  }
+
   .process-grid {
     grid-template-columns: 1fr;
   }
 
   .stats-container {
     grid-template-columns: 1fr;
-    gap: 2rem;
+    gap: 1.75rem;
   }
 
   .contact-form-container {
-    padding: 2rem 1.5rem;
+    padding: 2rem 1.25rem;
   }
 
   .footer-top-grid {
     grid-template-columns: 1fr;
     gap: 3rem;
+  }
+
+  .philosophy-section {
+    padding: 90px 5%;
+  }
+}
+
+/* Small Mobile Breakpoint (<= 480px) */
+@media (max-width: 480px) {
+  .brand-name {
+    font-size: 1.45rem;
+  }
+
+  .brand-subtitle {
+    font-size: 0.58rem;
+  }
+
+  .about-image {
+    height: 320px;
+  }
+
+  .about-image-badge {
+    position: relative;
+    right: 0;
+    bottom: 0;
+    margin-top: 1rem;
+    max-width: 100%;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    text-align: center;
+    gap: 0.5rem;
+  }
+
+  .floating-whatsapp span {
+    display: none; /* Icon-only compact badge on micro screens */
+  }
+
+  .floating-whatsapp {
+    padding: 0.85rem;
+    border-radius: 50%;
   }
 }
