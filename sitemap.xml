@@ -1,39 +1,233 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  
+  <!-- Homepage -->
   <url>
     <loc>https://studiomaison.in/</loc>
     <lastmod>2026-08-29</lastmod>
-    <changefreq>monthly</changefreq>
+    <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80</image:loc>
+      <image:title>Studio Maison Interior Design - Luxury Residential & Commercial Interiors</image:title>
+    </image:image>
   </url>
+
+  <!-- About Section -->
   <url>
     <loc>https://studiomaison.in/#about</loc>
     <lastmod>2026-08-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
+
+  <!-- Services Section -->
   <url>
     <loc>https://studiomaison.in/#services</loc>
     <lastmod>2026-08-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
+
+  <!-- Residential Interior Design Service -->
+  <url>
+    <loc>https://studiomaison.in/#services</loc>
+    <lastmod>2026-08-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Luxury Home Interiors Service -->
+  <url>
+    <loc>https://studiomaison.in/#services</loc>
+    <lastmod>2026-08-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Apartment Interiors Service -->
+  <url>
+    <loc>https://studiomaison.in/#services</loc>
+    <lastmod>2026-08-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Living Room Design Service -->
+  <url>
+    <loc>https://studiomaison.in/#services</loc>
+    <lastmod>2026-08-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Modular Kitchen Design Service -->
+  <url>
+    <loc>https://studiomaison.in/#services</loc>
+    <lastmod>2026-08-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Bedroom Interiors Service -->
+  <url>
+    <loc>https://studiomaison.in/#services</loc>
+    <lastmod>2026-08-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Office Interiors Service -->
+  <url>
+    <loc>https://studiomaison.in/#services</loc>
+    <lastmod>2026-08-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Commercial Spaces Service -->
+  <url>
+    <loc>https://studiomaison.in/#services</loc>
+    <lastmod>2026-08-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Space Planning Service -->
+  <url>
+    <loc>https://studiomaison.in/#services</loc>
+    <lastmod>2026-08-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Custom Furniture & Styling Service -->
+  <url>
+    <loc>https://studiomaison.in/#services</loc>
+    <lastmod>2026-08-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Projects/Portfolio Section -->
+  <url>
+    <loc>https://studiomaison.in/#projects</loc>
+    <lastmod>2026-08-29</lastmod>
+    <changefreq>bi-weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Project 1: The Grand Horizon Villa -->
   <url>
     <loc>https://studiomaison.in/#projects</loc>
     <lastmod>2026-08-29</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1000&q=80</image:loc>
+      <image:title>The Grand Horizon Villa - Modern Luxury Residence Interior Design</image:title>
+    </image:image>
   </url>
+
+  <!-- Project 2: Urban Penthouse Suite -->
+  <url>
+    <loc>https://studiomaison.in/#projects</loc>
+    <lastmod>2026-08-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1600566753376-12c8ab7fb75b?auto=format&fit=crop&w=1000&q=80</image:loc>
+      <image:title>Urban Penthouse Suite - Contemporary Apartment Interior Design</image:title>
+    </image:image>
+  </url>
+
+  <!-- Project 3: Double-Height Lounge -->
+  <url>
+    <loc>https://studiomaison.in/#projects</loc>
+    <lastmod>2026-08-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1000&q=80</image:loc>
+      <image:title>Double-Height Lounge - Luxury Living Space Interior Design</image:title>
+    </image:image>
+  </url>
+
+  <!-- Project 4: Warm Neutral Residence -->
+  <url>
+    <loc>https://studiomaison.in/#projects</loc>
+    <lastmod>2026-08-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=1000&q=80</image:loc>
+      <image:title>Warm Neutral Residence - Minimalist Home Interior Design</image:title>
+    </image:image>
+  </url>
+
+  <!-- Project 5: Italian Marble Kitchen -->
+  <url>
+    <loc>https://studiomaison.in/#projects</loc>
+    <lastmod>2026-08-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=1000&q=80</image:loc>
+      <image:title>Italian Marble Kitchen - Bespoke Modular Kitchen Design</image:title>
+    </image:image>
+  </url>
+
+  <!-- Project 6: Master Suite Sanctuary -->
+  <url>
+    <loc>https://studiomaison.in/#projects</loc>
+    <lastmod>2026-08-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1616594039964-ae9021a400a0?auto=format&fit=crop&w=1000&q=80</image:loc>
+      <image:title>Master Suite Sanctuary - Elegant Bedroom Interior Design</image:title>
+    </image:image>
+  </url>
+
+  <!-- Project 7: Executive Corporate Suite -->
+  <url>
+    <loc>https://studiomaison.in/#projects</loc>
+    <lastmod>2026-08-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1000&q=80</image:loc>
+      <image:title>Executive Corporate Suite - Premium Office Interior Design</image:title>
+    </image:image>
+  </url>
+
+  <!-- Project 8: Hillside Private Estate -->
+  <url>
+    <loc>https://studiomaison.in/#projects</loc>
+    <lastmod>2026-08-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1613977257363-707ba9348227?auto=format&fit=crop&w=1000&q=80</image:loc>
+      <image:title>Hillside Private Estate - Luxury Villa Interior Design</image:title>
+    </image:image>
+  </url>
+
+  <!-- Process Section -->
   <url>
     <loc>https://studiomaison.in/#process</loc>
     <lastmod>2026-08-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
+
+  <!-- Contact Section -->
   <url>
     <loc>https://studiomaison.in/#contact</loc>
     <lastmod>2026-08-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
+
 </urlset>
